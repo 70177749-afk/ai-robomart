@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #061116;
+    color: #F4FFFF;
+    background-image:
+      radial-gradient(circle at 12% 10%, rgba(0, 229, 240, 0.07), transparent 34%),
+      radial-gradient(circle at 88% 18%, rgba(0, 191, 166, 0.06), transparent 32%),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240'%3E%3Cg fill='none' stroke='%2300E5F0' stroke-opacity='0.065' stroke-width='1'%3E%3Cpath d='M0 40 H52 L72 60 H138 L158 40 H240'/%3E%3Cpath d='M0 140 H36 L58 118 H120 L144 142 H200 L220 122 H240'/%3E%3Cpath d='M0 206 H86 L104 188 H186 L206 208 H240'/%3E%3Cpath d='M40 0 V40 M158 0 V40 M98 60 V118 M200 142 V240 M120 118 V188'/%3E%3C/g%3E%3Cg fill='%2300E5F0' fill-opacity='0.14'%3E%3Ccircle cx='52' cy='40' r='2'/%3E%3Ccircle cx='138' cy='60' r='2'/%3E%3Ccircle cx='58' cy='118' r='2'/%3E%3Ccircle cx='144' cy='142' r='2'/%3E%3Ccircle cx='200' cy='142' r='2'/%3E%3Ccircle cx='104' cy='188' r='2'/%3E%3C/g%3E%3C/svg%3E"),
+      linear-gradient(180deg, #061116 0%, #071C24 55%, #061116 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+}
+
+/* Precision circuit-board overlay for Hero & Feature panels */
+.cyber-grid {
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320' viewBox='0 0 320 320'%3E%3Cg fill='none' stroke='%2300E5F0' stroke-opacity='0.16' stroke-width='1.1'%3E%3Cpath d='M0 64 H72 L96 88 H192 L220 60 H320'/%3E%3Cpath d='M0 192 H56 L84 164 H168 L196 192 H268 L292 168 H320'/%3E%3Cpath d='M0 276 H112 L138 250 H244 L268 274 H320'/%3E%3Cpath d='M96 0 V88 M220 0 V60 M168 88 V164 M268 192 V320 M138 164 V250'/%3E%3C/g%3E%3Cg fill='%2300E5F0' fill-opacity='0.35'%3E%3Ccircle cx='96' cy='88' r='2.5'/%3E%3Ccircle cx='192' cy='88' r='2.5'/%3E%3Ccircle cx='168' cy='164' r='2.5'/%3E%3Ccircle cx='268' cy='192' r='2.5'/%3E%3Ccircle cx='138' cy='250' r='2.5'/%3E%3C/g%3E%3C/svg%3E"),
+    linear-gradient(to right, rgba(0, 229, 240, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 229, 240, 0.04) 1px, transparent 1px);
+  background-size: 320px 320px, 44px 44px, 44px 44px;
+}
+
+.cyber-panel-circuit {
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='none' stroke='%2300E5F0' stroke-opacity='0.08' stroke-width='1'%3E%3Cpath d='M0 50 H60 L82 72 H150 L172 50 H220'/%3E%3Cpath d='M0 160 H90 L112 138 H180 L200 158 H220'/%3E%3Cpath d='M82 72 V138 M172 0 V50'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.glass-panel {
+  background: linear-gradient(155deg, rgba(10, 48, 57, 0.56), rgba(7, 28, 36, 0.88));
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 229, 240, 0.18);
+  box-shadow: 0 12px 32px -14px rgba(0, 0, 0, 0.7), inset 0 1px 0 0 rgba(0, 229, 240, 0.08);
+}
+
+.glass-card {
+  background: linear-gradient(150deg, rgba(10, 48, 57, 0.52), rgba(7, 28, 36, 0.92));
+  border: 1px solid rgba(0, 229, 240, 0.16);
+  box-shadow: 0 10px 26px -14px rgba(0, 0, 0, 0.75);
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.glass-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(0, 229, 240, 0.52);
+  box-shadow: 0 14px 30px -12px rgba(0, 229, 240, 0.22);
+}
+
+.cyber-btn-primary {
+  background: linear-gradient(135deg, #00E5F0 0%, #00BFA6 100%);
+  color: #061116;
+  font-weight: 700;
+  transition: filter 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.cyber-btn-primary:hover {
+  filter: brightness(1.07);
+  box-shadow: 0 0 20px -4px rgba(0, 229, 240, 0.45);
+}
+
+.cyber-btn-outline {
+  background: rgba(7, 28, 36, 0.85);
+  border: 1px solid rgba(0, 229, 240, 0.42);
+  color: #F4FFFF;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.cyber-btn-outline:hover {
+  background: rgba(10, 48, 57, 0.9);
+  border-color: #00E5F0;
+  color: #00E5F0;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #061116;
+}
+::-webkit-scrollbar-thumb {
+  background: #0A3039;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00BFA6;
+}

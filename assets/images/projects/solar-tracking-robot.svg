@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#040814"/>
+      <stop offset="55%" stop-color="#0a1738"/>
+      <stop offset="100%" stop-color="#050b1c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <rect width="800" height="520" fill="url(#grid)"/>
+  <circle cx="400" cy="240" r="230" fill="url(#glow)"/>
+  <g stroke="#fbbf24" stroke-opacity="0.4" stroke-width="2" fill="none">
+    <path d="M24 52 L24 24 L52 24"/>
+    <path d="M748 24 L776 24 L776 52"/>
+    <path d="M24 468 L24 496 L52 496"/>
+    <path d="M748 496 L776 496 L776 468"/>
+  </g>
+  
+      <circle cx="605" cy="115" r="42" fill="#fbbf24" fill-opacity="0.85"/>
+      <g stroke="#fbbf24" stroke-opacity="0.55" stroke-width="3">
+        <path d="M605 50 L605 28 M605 180 L605 202 M540 115 L518 115 M670 115 L692 115 M558 68 L542 52 M652 162 L668 178"/>
+      </g>
+      <g stroke="#38bdf8" stroke-width="3" fill="#0f2147">
+        <rect x="325" y="315" width="150" height="42" rx="10"/>
+        <rect x="384" y="220" width="32" height="95" rx="6"/>
+        <polygon points="240,195 510,130 545,215 275,280" fill="#0b2250" stroke="#22d3ee"/>
+      </g>
+      <path d="M335 172 L370 257 M425 151 L460 236 M258 238 L528 172" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="2"/>
+    
+  <rect x="28" y="446" width="250" height="32" rx="8" fill="#071026" stroke="#fbbf24" stroke-opacity="0.55"/>
+  <text x="44" y="467" fill="#fbbf24" font-family="monospace" font-size="13" font-weight="bold">DUAL-AXIS // PV TRACKER</text>
+  <text x="772" y="467" text-anchor="end" fill="#e2e8f0" font-family="sans-serif" font-size="15" font-weight="700">SOLAR TRACKING ROBOT</text>
+</svg>
